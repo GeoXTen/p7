@@ -1,0 +1,7 @@
+Nama berkas: papan-slot.jpg, misalnya 3-1.jpg = papan 3 slot 1. Boleh juga .png. Semua huruf kecil.
+Mengganti: Add file > Upload files, nama yang sama menggantikan yang lama, lalu Commit changes.
+Menghapus: buka berkasnya, titik tiga > Delete file > Commit changes.
+
+Ukuran: papan 1-2 = 1280 x 640, papan 3 dan 5 = 640 x 960, papan 4 dan 6 = 1024 x 768, papan 7 = 768 x 768.
+Paling besar 2048 x 2048, sebaiknya di bawah 300 KB. Tiap papan 6 slot.
+Lama tampil, transisi, dan bentuk diatur di daftar.txt.
