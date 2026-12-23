@@ -1,0 +1,20 @@
+---
+layout: null
+---
+p7
+waktu={{ site.time | date: "%s" }}
+
+# Setelan tiap papan. Boleh diubah: angka detik (3-600), transisi, dan bentuk.
+# transisi: pudar geser dorong sapuan kerai lingkaran zoom piksel acak
+# bentuk: utuh (gambar tidak dipotong) atau penuh (memenuhi layar, tepi terpotong)
+papan=1 detik=10 transisi=acak bentuk=utuh
+papan=2 detik=10 transisi=acak bentuk=utuh
+papan=3 detik=10 transisi=acak bentuk=utuh
+papan=4 detik=10 transisi=acak bentuk=utuh
+papan=5 detik=10 transisi=acak bentuk=utuh
+papan=6 detik=10 transisi=acak bentuk=utuh
+papan=7 detik=10 transisi=acak bentuk=utuh
+
+# Daftar gambar di bawah ini diisi otomatis oleh GitHub. Jangan diubah.
+{% for f in site.static_files %}gambar={{ f.path }}
+{% endfor %}
